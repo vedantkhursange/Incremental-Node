@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "username": "Alice",
+    "email": "alice@example.com",
+    "mobileNumber": "9876543210",
+    "password": "secure123",
+    "userRole": "user"
+  },
+  {
+    "id": "1",
+    "username": "vedant",
+    "email": "alie@example.com",
+    "mobileNumber": "9876543210",
+    "password": "secure1244",
+    "userRole": "user"
+  }
+]

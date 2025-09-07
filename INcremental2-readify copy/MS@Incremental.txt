@@ -1,0 +1,1962 @@
+Question No: 1/1
+Node JS
+TASK (Week 4)
+Day 3:
+Define and export the following functions in Week4Day3&4.js
+addData(userData, callback):
+1. Adds user data to an array named "dataArray".
+2. Accepts user data (username, email, mobileNumber, password, and userRole) and an optional callback function.
+3. If a callback is provided, it is invoked with the added user data.
+4. Handles errors by logging them and invoking the callback with the error.
+displayData ():
+5. Logs the information of all users info in the array "dataArray" to the console.
+6. Each user's information is displayed with an index, starting from 1.
+callbackFunction(err, addedUserData):
+7. A sample callback function to handle the result of adding user data.
+8. If an error is present, it logs the error.
+9. If the addition is successful, it logs a success message with the added user data.
+Day 4:
+Define and export the following functions in Week4Day3&4.js
+writeDataToFile ):
+10. Creates a write stream to a file named 'userData.json.
+11. Writes the user data stored in the dataArray to the file in JSON format.
+12. Outputs a log message indicating that the data has been written to userData.json using streams.
+readDataAndPrint:
+13. Creates a read stream from the 'userData.json' file with UTF-8 encoding.
+14. Reads the content of the file.
+15. Parses the JSON data and logs the user information to the console.
+16. Handles errors during the file reading process by logging error messages.
+Day 5:
+Define and export the followina functions in Week4dav5.is
+
+Question No : 1 / 1
+Day 5:
+Define and export the following functions in Week4day5.js
+writeDataToFileUsingFileSystem ():
+• Creates an array of objects named booksArray with the keys: title, author, description, price, stockQuantity, category, and coverlmage.
+• Converts the booksArray containing book information to a JSON-formatted string.
+• Writes the JSON data to a file named booksData.json using the writeFileSync method from the fs module.
+• Outputs a log message indicating that the data has been written to booksData.json.
+readDataAndPrintUsingFileSystem ():
+• Reads the content of the booksData.json file using the readFileSync method from fs with UTF-8 encoding.
+• Parses the JSON data obtained from the file into an array (readData).
+• Logs the book information to the console for each book in the readData array.
+• Handles errors during the file reading process by logging error messages if any issue occurs.
+General note:
+In the index.js
+Using the express run the backend code in the port 8080.
+Create a instance of express and using use() function define the endpoints for all the routers.
+Under routes folder
+In the appropriate file define the routes for the function that are defined under controllers folder.
+TASK (Week 5)
+Day 1:
+Define the functions mentioned below in the userController_fs.js under controllers folder,
+Reading Data from JSON File:
+17. The code checks if the JSON file (usersData.json) exists.
+18. If the file exists, it reads the raw data from the file, parses it as JSON, and pushes it into the usersData array.
+Define the function named "register _fs":
+19. Handles user registration based on the data received in the request body.
+20. Checks if the provided email already exists in the usersData array.
+21. If the email exists, it returns an error response.
+22. If not, it creates a new user object, adds it to the usersData array, writes the updated array to the file, and returns a success response.
+23. Define the route in the userRoutes _fs.js under routes folder.
+24. Refer the below screenshot for request object, endpoint name, response object and method.
+Q
+
+Question No: 1/1
+习°
+Define the function named "register_fs":
+19. Handles user registration based on the data received in the request body.
+20. Checks if the provided email already exists in the usersData array.
+21. If the email exists, it returns an error response.
+22. If not, it creates a new user object, adds it to the usersData array, writes the updated array to the file, and returns a success response.
+23. Define the route in the userRoutes _fs.js under routes folder.
+24. Refer the below screenshot for request object, endpoint name, response object and method.
+25. For any bad request send the status as 500 with the error message.
+POST v 315377415bbaececadone.premiumproject.examly.io/user_fs/registerFs Send
+Query Headers 2 Auth
+Body 1 Tests Pre Run
+JSON XML Text Form Form-encode GraphQL
+Binary
+JSON Content
+1 {
+3
+41
+5
+6
+71
+8 }
+9
+"id": "1",
+"username": "Alice"
+"email": "alice@example.com",
+"mobileNumber": "9876543210",
+"password": "secure123",
+"userRole": "user"
+Format
+Status: 200 OK Size: 68 Bytes
+Time: 104 ms
+Response
+Headers & Cookies
+Results
+Docs
+1
+2
+3
+4
+5
+{
+"error": false,
+"message": "User Registration Successful",
+"data": null
+}
+Define the function named "login _fs"
+26. Handles user login based on the provided email and password.
+27. Searches for a user with the given email in the usersData array.
+28. If the user is found, it checks if the provided password matches the stored password.
+29. Define the route in the userRoutes_fs.js under routes folder.
+
+Question No : 1 / 1
+Define the function named "login _fs"
+26. Handles user login based on the provided email and password.
+27. Searches for a user with the given email in the usersData array.
+28.If the user is found, it checks if the provided password matches the stored password.
+29. Define the route in the userRoutes _fs.js under routes folder.
+30. Refer the below screenshot for request object, endpoint name, response object and method.
+31. For any bad request send the status as 500 with the error message.
+POST v aed315377415bbaececadone.premiumproject.examly.io/user_fs/loginFs
+Send
+Query Headers 2 Auth Body Tests Pre Run
+JSON XML Text Form Form-encode GraphQL
+JSON Content
+1 {
+2
+3
+"email": "alice@example.com",
+"password": "secure123"
+}
+5
+Binary
+Format
+Status: 200 OK Size: 74 Bytes
+Time: 99 ms
+Response
+Headers 8
+Cookies
+Results
+1
+2
+3
+4
+5
+"error": false,
+"message": "Login Successfully",
+"email": "alice@example.com"
+}
+Define the functions mentioned below in the userController_fs.js under controllers folder,
+Define the function named "resetPassword _fs":
+32. Resets the password for a user based on the provided email.
+33. Finds the user in the usersData array, updates the password, writes the updated array to the file, and returns a success response.
+34. Define the route in the userRoutes_fs.js under routes folder.
+35. Refer the below screenshot for request object, endpoint name, response object and method.
+可。
+Docs
+
+Question No: 1/1
+Define the function named "resetPassword _fs":
+32. Resets the password for a user based on the provided email.
+33. Finds the user in the usersData array, updates the password, writes the updated array to the file, and returns a success response.
+34. Define the route in the userRoutes_fs.js under routes folder.
+35. Refer the below screenshot for request object, endpoint name, response object and method.
+36. For any bad request send the status as 500 with the error message.
+PUT v 377415bbaececadone.premiumproject.examly.io/user_fs/resetPasswordFs
+Send
+Query Headers 2 Auth Body Tests Pre Run
+Time: 42 ms
+JSON XML Text Form Form-encode GraphQL
+Binary
+JSON Content
+1 {
+2
+}
+"email": "alice@example.com",
+"password": "newPassword456"
+4
+5
+Format
+Status: 200 OK Size: 83 Bytes
+Response
+Headers 8 Cookies
+1
+2
+3
+4
+5
+}
+Results
+Docs
+"error": false,
+"message": "User Password has been updated successfully",
+"data": null
+Define the function named "getAllUsers _fs"
+37. Returns a list of all users, excluding their passwords, in a JSON response
+38. Define the route in the userRoutes _fs.js under routes folder.
+39. Refer the below screenshot for request object, endpoint name, response object and method.
+40.For any bad request send the status as 500 with the error message.
+GET v 15377415bbaececadone.premiumproject.examly.io/user_fs/getAllUsersFs
+Send
+Status: 200 OK
+Size: 169 Bytes
+Time: 95 ms
+
+Question No: 1/1
+Define the function named "getAllUsers _fs"
+37. Returns a list of all users, excluding their passwords, in a JSON response
+38. Define the route in the userRoutes _fs.js under routes folder.
+39. Refer the below screenshot for request object, endpoint name, response object and method.
+40.For any bad request send the status as 500 with the error message.
+GET v 15377415bbaececadone.premiumproject.examly.io/user_fs/getAllUsersFs
+Send
+Query Headers 2 Auth Body 1 Tests Pre Run
+回
+JSON XML Text Form Form-encode GraphQL
+JSON Content
+1
+Binary
+Format
+Status: 200 OK Size: 169 Bytes Time: 95 ms
+Response
+Headers & Cookies
+Results
+Docs
+1
+{
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13 }
+"essa falsel users found successfully",
+"data": [
+{
+"id": "1"
+"username"": "Alice",
+"email": "alice@example.com",
+"mobileNumber": "9876543210",
+"userRole": "user"
+}
+]
+Day 2:
+Define the functions mentioned below in the bookController_fs.js under the controllers folder.
+Reading Data from JSON File:
+41. The code checks if the JSON file (booksData.json) exists using fs.existsSync ()
+42. If the file exists:
+a. It reads the raw data from the file using fs.readFileSync() with UTF-8 encoding.
+h Darene the lend cantant and atarad it in the aera named hankenata
+
+Question No: 1/1
+Day 2:
+Define the functions mentioned below in the bookController_fs.js under the controllers folder.
+Reading Data from JSON File:
+41. The code checks if the JSON file (booksData.json) exists using fs.existsSync ().
+42.If the file exists:
+a. It reads the raw data from the file using fs.readFileSync() with UTF-8 encoding.
+b. Parses the JSON content and stores it in the array named booksData.
+Define the function named addBook_fs:
+43. Handles adding a new book based on the data received in the request body (req.body).
+44. Checks if the book already exists by comparing title and author with existing entries in the booksData array.
+45.If the book already exists:
+a. Returns an error response: { "error": true, "message": "Book already exists", "data": null }
+b. Creates a new book object with attributes: id, title, author, description, price, stockQuantity, category, and coverlmage.
+47. Adds the new book to the booksData array.
+48. Writes the updated array to the file (booksData.json) using fs.writeFileSync ().
+49.Returns a success response: {"error": false, "message". "Book Added Successfully", "data": newBook }
+50. For any unexpected error: Returns a 500 status code with the error message.
+Q
+POST
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/book_fs/addBookFs
+Sendlv
+Params Auth Headers (9)
+Body • Scripts Tests Settings
+raw y
+JSON<
+1
+6
+7
+"id": 1,
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"description": "A novel set in the Jazz Age exploring
+themes of wealth, love, and the American Dream.",
+"price": 499.99,
+"stockOuantitv"：20.
+Cookies
+Beautify
+Body • 9
+{} JSON v
+1
+2
+3
+4
+5
+6
+｛
+7
+8
+200 OK
+• 524 ms • 656 B • Eê | 00o
+引
+배 Q
+> Preview
+Y Visualize
+"error": false,
+"message": "Book Added Successfully",
+"data": {
+"id": 1,
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"description": "A novel set in the Jazz Age exploring themes
+
+Question No: 1/1
+48. Writes the updated array to the file (booksData.json) using fs.writeFileSync().
+49.Returns a success response: 1 "error": false, "message": "Book Added Successfully", "data": newBook }
+50. For any unexpected error: Returns a 500 status code with the error message.
+POST
+く
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/book_fs/addBookFs
+Sendlく
+Params Auth Headers (9)
+raw y
+JSON <
+Body • Scripts Tests Settings
+Cookies
+Beautify
+2
+3
+5
+6
+"id": 1,
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"description": "A novel set in the Jazz Age exploring
+themes of wealth, love, and the American Dream.",
+"price": 499.99,
+"stockQuantity": 20,
+"category": "Classic Literature",
+"coverImage": "https://example.com/images/gatsby-jpg"
+10
+11
+｝
+Body < y
+{} JSON v
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+}
+200 OK
+• 524 ms • 656 B • Eê | 000
+1 = Q1
+• Preview
+Y Visualize
+く
+"error":
+false,
+"message": "Book Added Successfully",
+"data": {
+"id": 1,
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"description": "A novel set in the Jazz Age exploring themes
+of wealth, love, and the American Dream.",
+"price": 499.99,
+"stockQuantity"： 20，
+"category": "Classic Literature",
+"coverImage": "https://example.com/images/gatsby.jpg"
+Define the function named getAllBooks_fs:
+51. Retrieves and returns all books stored in booksData.json.
+52.Sends a success response: { "error": false, "message": "All Books found successfully", "data": booksData }
+53. Handles any unexpected errors by returning a 500 status code with the error message.
+
+Question No: 1/1
+Define the function named getAllBooks_fs:
+51. Retrieves and returns all books stored in booksData.json.
+52. Sends a success response: {"error": false, "message": "All Books found successfully", "data": booksData }
+53. Handles any unexpected errors by returning a 500 status code with the error message.
+GET
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/book_fs/getAllBooksFs
+Params Auth Headers (7) Body Scripts Tests Settings
+Cookies
+Query Params
+Key
+Value
+Description
+000
+Bulk Edit
+Key
+Value
+Description
+Body v D
+{} JSON v
+1
+• Preview
+200 OK
+¿ Visualize
+Send
+426 ms • 1.03 KB • Ee | 000
+司Im QI0S
+"error":
+false,
+"message": "All Books found successfully",
+"data":
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+｝
+"id": 1,
+"title": "The Great Gatsby" ,
+"author": "F. Scott Fitzgerald",
+"description": "A classic novel set in the Jazz Age.",
+"price": 300,
+"stockQuantity": 10,
+"category": "Fiction",
+"coverImage": "/images/great-gatsby-jpg"
+"id": 2,
+"title": "A Brief History of Time",
+"author": "Stephen Hawking",
+"description": "An overview of cosmology and the universe.
+"price": 500,
+"stockQuantity": 5,
+"catecorv": "Science".
+Day 3:
+Define the function named getBookByld_fs:
+54.Handles fetching a specific book based on the id received from the request parameters (req.params.id).
+
+Question No: 1/1
+Define the function named getBookByld _fs:
+54.Handles fetching a specific book based on the id received from the request parameters (req.params.id).
+55.Searches for the book in the booksData.json file using the id.
+56.lf a matching book is found:
+a. Returns a success response: { "error": false, "message": "Book found successfully", "data": book }
+57.If no match is found:
+b. Returns a 404 response with an error: { "error": true, "message": "No book found with ID {id}" }
+58.Handles unexpected errors with a 500 status code and the error message.
+GET
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/book_fs/getBookByldFs/1
+Send
+Params Auth Headers (7) Body Scripts Tests Settings
+Query Params
+Key
+Key
+Value
+Value
+Description
+Description
+Cookies
+∞ Bulk Edit
+Body
+{} JSON V
+1
+2
+3
+• Preview
+¿ Visualize
+200 OK
+• 513 ms • 580 B • Ee | 000
+≥ 1 = Q1 「
+10
+11
+12
+13|
+14
+"error": false,
+"message": "Book found successfully",
+"data": {
+"id": 1,
+"title":
+"The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"description": "A classic novel set in the Jazz Age.",
+"price": 300,
+"stockQuantity": 10,
+"category": "Fiction",
+"coverImage": "/images/great-gatsby-jpg"
+｝
+｝
+Define the function named deleteBookByld _fs:
+59.Handles deleting a specific book using the id from req.params.id.
+60. Searches for the index of the book in the booksData array.
+61. If the book is found: Removes it from the array and updates the booksData.ison file using fs.writeFileSync ().
+
+Question No: 1/1
+Define the function named deleteBookByld _fs:
+59.Handles deleting a specific book using the id from req.params.id.
+60. Searches for the index of the book in the booksData array.
+61. If the book is found: Removes it from the array and updates the booksData.json file using fs.writeFileSync().
+a. Returns a success response: { "error": false, "message": "Book Deleted Successfully", "data": deletedBook }
+62. If not found:
+b. Returns a 404 response with error: { "error": true, "message": "No book found with ID fid}" }
+63.Handles any unexpected error by returning a 500 status code with the error message.
+DELETE https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/book_fs/deleteBookByldFs/1
+Send v
+Params Auth Headers (7) Body Scripts Tests Settings
+Query Params
+Key
+Key
+Value
+Value
+Description
+Description
+Cookies
+• Bulk Edit
+Body < y
+｛J JSON <
+1
+2
+4
+• Preview
+Visualize
+200 OK
+• 477 ms • 584 B • Eê ||
+からの
+≥1 = Q 1
+10
+11
+12
+13|
+14
+15
+16
+"error": false,
+"message": "Book Deleted Successfully",
+"data": [
+"id": 1,
+"title"：
+"The Great Gatsby",
+"author": "F.
+Scott Fitzgerald",
+"description": "A classic novel
+"price": 300,
+"stockQuantity": 10,
+"category":
+"Fiction",
+"coverImage": "/images/great-gatsby-jpg"
+set in the Jazz Age.",
+]
+
+Question No : 1/1
+Day 4:
+Model: Book (models/book.js)
+Fields and Validations:
+• title
+• Type: String
+• Required: Yes
+• Validation: Trimmed to remove unnecessary spaces.
+• author
+• Type: String
+• Required: Yes
+• description
+• Type: String
+• Required: Yes
+• price
+• Type: Number
+• Required: Yes
+• Validation: Minimum value should be 0.
+• stockQuantity
+• Type: Number
+• Required: Yes
+• Validation: Minimum value should be 0.
+• category
+• Type: String
+• Required: Yes
+• Validation: Must be one of the following values:
+• 'Fiction', 'Non-fiction', 'Science', 'Comics', 'Romance', 'Thriller', 'Fantasy', 'Children'
+• coverlmage
+• Type: String
+• Required: Yes
+• Includes automatic timestamps for creation and update.
+Controller: Book Controller (controllers/bookController.js)
+Function: getAllBooks(req, res)
+• Retrieves all book records from the database using find ({}).
+• Returns a JSON response containing the list of all books with HTTP status 200 OK.
+• If an error occurs, responds with a 500 Internal Server Error in the format: {"message": error.message }
+GET
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/book/getAllBooks
+Send
+
+Question No: 1/1
+GET
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/book/getAllBooks
+Send｜v
+Params Auth Headers (7)
+Body Scripts Tests Settings
+rawV
+JSON <
+1 Ctrl+Alt+P for Postbot
+Cookies
+Beautify
+Body <
+｛｝ JSON Y
+[
+3
+200 OK
+• Preview
+Visualize v
+• 405 ms • 730 B • Ce | 000
+-ゃ
+= Q1
+10
+11
+12
+13
+14
+15
+"_id": "689b155ee4079f9ed837cc19" ,
+"title": "The Great Gatsby - Revised Edition",
+"author": "F. Scott Fitzgerald",
+"description": "A classic novel set in the Jazz Age,
+exploring themes of wealth, love, and the American
+"price": 599,
+"stockQuantity": 30,
+"Fiction",
+"coverImage": "https://example.com/images/great-gatsby.
+"2025-08-12T10:20:14.810Z",
+"updatedAt": "2025-08-12T10:21:30.166Z" ,
+]
+凶
+Function: getBookByld (req, res)
+• Retrieves a single book record based on the provided ID using findByld (id).
+• If no book is found, returns a 404 Not Found response in the format:{ "message": "Cannot find any book with ID {id}" }
+• If an error occurs, responds with a 500 Internal Server Error in the format: "message": error.message }
+GET
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/book/getBookByld/689b155ee4079f9ed837cc19
+Params Auth Headers (7) Body Scripts Tests Settings
+Body •
+Cookies
+JSON <
+Beautify
+LJ JSON <
+• Preview
+Y Visualize
+200 OK
+Send
+• 463 ms • 728 B • Cà
+小
+= Q 1
+
+Question No: 1/1
+Function: getBookByld(reg, res)
+• Retrieves a single book record based on the provided ID using findByld (id).
+• If no book is found, returns a 404 Not Found response in the format: { "message": "Cannot find any book with ID {id}" }
+• If an error occurs, responds with a 500 Internal Server Error in the format:{ "message": error.message}
+GET
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/book/getBookByld/689b155ee4079f9ed837cc19
+Send v
+Params Auth Headers (7) Body Scripts Tests Settings
+raw y
+JSON<
+1 Ctrl+Alt+P for Postbot
+Cookies
+Beautify
+Body < y
+｛｝ JSONY
+1
+{
+200 OK
+• 463 ms • 728 B • Cê ||
+▶ Preview Ya Visualize <
+10
+11
+12
+13
+"_id": "689b155ee4079f9ed837cc19" ,
+"title": "The Great Gatsby - Revised Edition",
+"author": "F. Scott Fitzgerald",
+"description": "A classic novel set in the Jazz Age,
+exploring themes of wealth, love, and the American Dream.
+"price": 599,
+"stockQuantity": 30,
+"category": "Fiction",
+"coverImage": "https://example.com/images/great-gatsby-jpg",
+"createdAt": "2025-08-12T10:20:14.810Z" ,
+"updatedAt": "2025-08-12T10:21:30.166Z" ,
+"__V" : 0
+Function: addBook(req, res)
+• Attempts to create a new book entry in the database using create(req.body).
+• On success, responds with a 201 Created status and the following response: "message": "Book Added Successfully", "book": newBook }
+• If an error occurs, responds with a 500 Internal Server Error in the format: {"message": error.message }
+DOST
+httne-H/R0RN-ahfdaheahchaod20Q517N97hfadefdhararenne nremiumnniant avamlvin/hankladdRank
+Send ?
+
+Question No: 1/1
+Function: addBook(req, res)
+• Attempts to create a new book entry in the database using create(req.body).
+• On success, responds with a 201 Created status and the following response:{ "message": "Book Added Successfully", "book": newBook }
+• If an error occurs, responds with a 500 Internal Server Error in the format: { "message": error.message }
+POST
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/book/addBook
+Send
+Params
+raw v
+Auth Headers (9)
+JSON <
+Body • Scripts Tests
+Settings
+Cookies
+Beautify
+Body v D
+1} JSON v
+1
+31
+201 Created
+• 492 ms • 760 B • (
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"description": "A classic novel set in the Jazz Age, exploring
+themes of wealth, love, and the American Dream.",
+"price": 499,
+"stockQuantity": 25,
+"category": "Fiction",
+"coverImage": "https://example.com/images/great-gatsby.jpg"
+10
+7
+9
+10
+11
+12
+13
+14
+15
+16
+D Preview Ya Visualize v
+"message": "Book Added Successfully",
+"book": {
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"description": "A classic novel set in the Jazz Age,
+exploring themes of wealth, love, and the American
+Dream.",
+"price": 499,
+"stockQuantity": 25,
+"category":
+"Fiction",
+"coverImage": "https://example.com/images/great-gatsby.
+jpg"
+"_id": "689b155ee4079{9ed837cc19" ,
+"createdAt": "2025-08-12T10:20:14.810Z" ,
+"updatedAt": "2025-08-12T10:20:14.810Z" ,
+"__V": 0
+子
+也
+Function: updateBook(req, res)
+• Updates an existing book record based on the provided ID using: findByldAndUpdate (id, req.body, { new: true })
+• If no book with the given ID exists, returns a 404 Not Found response in the format: 1 "message": "Cannot find any book with ID fid;" }
+• On success, responds with a 200 OK status and the following response: i "message". "Book Updated Successfully", "book": updatedBook 3
+
+Question No: 1/1
+Function: updateBook(req, res)
+• Updates an existing book record based on the provided ID using: findByldAndUpdate(id, req.body, ( new: true })
+• If no book with the given ID exists, returns a 404 Not Found response in the format: { "message": "Cannot find any book with ID {id}" }
+• On success, responds with a 200 OK status and the following response: { "message": "Book Updated Successfully", "book": updatedBook }
+• If an error occurs, responds with a 500 Internal Server Error in the format: { "message": error.message}
+PUT
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/book/updateBook/689b155ee4079f9ed837cc19
+Send
+Params Auth Headers (9)
+raw< JSON <
+1 €
+21
+3
+4
+5
+6
+Body • Scripts Tests Settings
+Cookies
+Beautify
+Body <
+｛3 JSON Y
+200 OK
+• Preview & Visualize | v
+• 460 ms • 775 B • Eê | 000
+1 =
+"title": "The Great Gatsby - Revised Edition",
+"price": 599,
+"stockQuantity": 30
+6
+8
+10
+11
+12
+13
+14
+15
+16
+"message": "Book Updated Successfully",
+"book": {
+"_id": "689b155ee4079f9ed837cc19",
+"title": "The Great Gatsby - Revised Edition",
+"author": "F. Scott Fitzgerald",
+"description": "A classic novel set in the Jazz Age,
+exploring themes of wealth, love, and the American
+Dream.",
+"price": 599,
+"stockQuantity"： 30，
+"category":
+"Fiction",
+"coverImage": "https://example.com/images/great-gatsby.
+jpg",
+"createdAt" :
+"2025-08-12T10:20:14.810Z",
+"updatedAt" :
+"2025-08-12T10:21:30.166Z",
+"__V": 0
+子
+Function: deleteBook(req, res)
+• Deletes a book record based on the provided ID using findByldAndDelete(id).
+
+Question No: 1 / 1
+Function: deleteBook(req, res)
+• Deletes a book record based on the provided ID using findByldAndDelete id).
+• If no book with the given ID exists, returns a 404 Not Found response in the format: { "message": "Cannot find any book with ID {id}" }
+• On success, responds with a 200 OK status and the following response: { "message": "Book Deleted Successfully" }
+• If an error occurs, responds with a 500 Internal Server Error in the format: { "message": error.message }
+DELETE https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/book/deleteBook/689b155ee4079f9ed837cc19
+Params Auth Headers (7) Body Scripts Tests Settings
+raw <
+JSON<
+1 Ctrl+Alt+P for Postbot
+Cookies
+Beautify
+Body <
+｛ JSON <
+> Preview
+Y Visualize v
+200 OK
+Send<
+• 406 ms • 347 B • Ce | 000.
+배Q-n~
+"message": "Book Deleted Successfully"
+｝
+Day 5:
+In the middleware/auth.js define the two functions
+1. generateToken - Implement the logic using jwt sign method generate the jwt token using the unique id and return it.
+2. validateToken - Implement the logic to validate the jwt, if the token in the authorization header is valid then use next else return the response with status 400 and message as
+"Authentication failed"
+
+•
+Question No: 1/1
+Day 5:
+In the middleware/auth.js define the two functions
+1. generateToken - Implement the logic using jwt sign method generate the jwt token using the unique id and return it.
+2. validateToken - Implement the logic to validate the jwt, if the token in the authorization header is valid then use next else return the response with status 400 and message as
+"Authentication failed"
+User Schema Definition Instruction
+Implement the logic in the models/user.js
+Fields and Validations:
+• username
+• Type: String
+• Required: Yes
+• email
+• Type: String
+• Required: Yes
+・Validation：
+• Must be unique.
+• mobileNumber
+• Type: String
+• Required: Yes
+• password
+• Type: String
+• Required: Yes
+• userRole
+• Type: String
+• Required: Yes
+• Uses a regular expression /A^\s@]+@[^\s@]+\.[^|s@]+$/ to ensure valid email format.
+In the controller/userController.js file define the following functions
+Function name: addUser (req, res)
+64. Attempts to create a new user in the database using User.create(req.body).
+65.Responds with a success message ({ "message": "Success" }) if the user is created successfully.
+66.For the api endpoint, request and response refer the below screenshot and add the logic accordingly.
+67.lf an error occurs, responds with a 500 Internal Server Error in the format { message: error.message }.
+POST V pcbaed315377415bbaececadone.premiumproject.examly.io/user/signup
+Send
+Query Headers 2 Auth
+Body 1 Tests Pre Run
+JSON XML Text Form Form-encode GraphQL Binary
+Status: 200 OK Size: 21 Bytes
+Time: 84 ms
+Response
+1 1
+Headers & Cookies
+Results
+Docs
+
+Question No: 1/1
+Function name: addUser (req, res)
+64.Attempts to create a new user in the database using User.create(req.body).
+65.Responds with a success message ({ "message": "Success" }) if the user is created successfully.
+66. For the api endpoint, request and response refer the below screenshot and add the logic accordingly.
+67.lf an error occurs, responds with a 500 Internal Server Error in the format { message: error.message }.
+POST v pcbaed315377415bbaececadone.premiumproject.examly.io/user/signup
+Send
+Status: 200 OK Size: 21 Bytes
+Query Headers 2 Auth
+Body 1 Tests Pre Run
+JSON XML Text Form Form-encode GraphQL Binary
+JSON Content
+Response
+1{
+2
+Format
+3
+}
+Headers 8 Cookies
+"message": "Success"
+1
+4
+5
+6
+7 }
+8
+"username": "Alice",
+"email": "alice@example.com",
+"mobileNumber": "9876543210",
+"password": "secure123",
+"userRole": "user"
+Time: 84 ms
+Results
+Docs
+Function name: getUserByEmailAndPassword
+68.Extracts email and password from the request body (req.body).
+69.Searches for a user in the database using findOne({ email, password }).
+70.If no user is found, responds with 404 Not Found and ¿ "message": "User not found" 3.
+71. Generates a JWT token (generateToken(user._id)) for authentication.
+72. Responds with a success message, including the user's details and token.
+73. If an error occurs, responds with a 500 Internal Server Error in the format { message: error.message }.
+POST abcbaed315377415bbaececadone.premiumproject.examly.io/user/login Send
+Status: 200 OK
+Query Headers 2 Auth Body 1 Tests Pre Run
+KON YMI Tovt Form Farm-onendo GranhOl Rinano
+Response
+1
+Size: 253 Bytes Time: 92 ms
+Headers & Cookies
+Results
+Docs
+
+Question No: 1/1
+Function name: getUserByEmailAndPassword
+68.Extracts email and password from the request body (req.body).
+69.Searches for a user in the database using findOne({ email, password }).
+70.If no user is found, responds with 404 Not Found and 1 "message": "User not found" 3.
+71. Generates a JWT token (generateToken(user._id)) for authentication.
+72. Responds with a success message, including the user's details and token.
+73. If an error occurs, responds with a 500 Internal Server Error in the format { message: error.message }.
+POST abcbaed315377415bbaececadone.premiumproject.examly.io/user/login
+Send
+Query Headers 2 Auth
+Body " Tests Pre Run
+JSON XML Text Form Form-encode GraphQL Binary
+JSON Content
+1 {
+2
+3
+"email": "alice@example.com",
+"password": "secure123"
+}
+5
+Format
+Status: 200 OK
+Size: 253 Bytes Time: 92 ms
+Response
+1
+{
+21
+3
+Headers &
+Cookies
+Results
+Docs
+{}
+゠
+"username": "Alice",
+"role":
+"user"
+"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVC]9
+.eyJ1c2VySWQi0iI2N2Z1MWE5MTFhNGVkYTBiNTIzZGEzMWYiLCJpYXQi0jE3N
+DQ3MDYyNDQsImV4cCI6MTc0NDcw0Tg0NH0
+-h20d12rHvv6IIG50u02BTpK4I945fGEm1IbRy4cCgT4",
+"id": "67fe1a911a4eda0b523da31f"
+5
+6
+}
+Day 6:
+Model: Orderltem (models/orderltem.js)
+Fields and Validations:
+• quantity
+• Type: Number
+• Required: Yes
+• Validation: Minimum value should be 1.
+• price
+• Type: Number
+• Required: Yes
+• Validation: Minimum value should be 0.
+・ book
+
+Question No: 1/1
+Day 6:
+Model: Orderltem (models/orderltem.js)
+Fields and Validations:
+• quantity
+• Typ: Number
+• Required: Yes
+• Validation: Minimum value should be 1.
+• price
+• Type: Number
+• Required: Yes
+• Validation: Minimum value should be 0.
+• book
+• Type: Objectld (Reference to the Book model)
+• Required: Yes
+• order
+• Type: Objectld (Reference to the Order model)
+• Required: Yes
+• Includes automatic timestamps for creation and update.
+Model: Order (models/order.js)
+Fields and Validations:
+・ orderDate
+• Type: Date
+• Default: Current date and time (Date.now).
+• orderStatus
+• Type: String
+• Required: Yes
+• Validation: Must be one of the following values:
+• 'Pending', 'Processing', 'Shipped', 'Delivered', 'Cancelled'
+• shippingAddress
+• Type: String
+• Required: Yes
+・billingAddress
+• Type: String
+• Required: Yes
+• totalAmount
+• Type: Number
+• Required: Yes
+• Validation: Minimum value should be 0.
+• user
+
+Question No: 1/1
+• user
+• Type: Objectld (Reference to the User model).
+• Required: Yes
+• orderltems
+• Type: Array of Objectlds (Reference to Orderltem).
+• Includes automatic timestamps for creation and update.
+Controller: Order Controller (controllers/orderController.js)
+Function: addOrder (req, res)
+• Handles the creation of a new order with dynamic calculation of total amount and real-time book stock deduction.
+• Extracts orderltems, user, shippingAddress, and billingAddress from the request body.
+• Validates that the order contains at least one item.
+• If not, responds with 400 Bad Request: { "message": "Order must contain at least one item." }
+• Creates a new order with:
+• Reference to the user (converted to mongoose.Types.Objectld)
+• An empty orderltems array
+• totalAmount initialized to 0
+• orderStatus set to "Pending"
+• Provided shippingAddress and billingAddress
+• Saves the empty order to the database.
+• Iterates through each item in orderltems:
+• Verifies that the book exists; if not, responds with 404 Not Found
+it es Not do with 400 Bad Reques
+• Checks if the requested quantity is in stock; if not, responds with 400 Bad Request
+• Deducts the quantity from the book's stock and updates the book document
+• Creates a new Orderltem document referencing the book and the order
+• Tracks the Orderltem IDs and calculates the total cost
+• Updates the saved order with the generated orderltems and computed totalAmount, then saves it again.
+• On success, responds with 201 Created: { "message": "Order Placed Successfully", "order": savedOrder }
+• If an error occurs, responds with 500 Internal Server Error: { "message": error.message }
+POST
+く
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/order/addOrder
+Send
+Params Auth Headers (9)
+Body • Scripts Tests Settings
+raw<
+JSON <
+Cookies
+Beautify
+3
+"user": "64f0a12b9f3a2d2c8845a321",
+"shippingAddress": "123 Main Street, Mumbai",
+Body <
+｛3 JSONy D Preview @ Visualize v
+1
+2
+3
+201 Created
+• 453 ms • 727 B • Eê | 000
+1 =
+"message": "Order Placed Successfully",
+"order": {
+"orderStatus": "Pending",
+
+Question No: 1/1
+POSTく
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/order/addOrder
+Params Auth Headers (9)
+raw v
+JSON <
+Body •
+Scripts Tests Settings
+Cookies
+Beautify
+Body
+｛｝ JSON Y
+2
+3
+"user": "64f0a12b9f3a2d2c8845a321" ,
+"shippingAddress": "123 Main Street, Mumbai",
+"billingAddress": "123 Main Street, Mumbai",
+"orderItems": [
+£
+"book": "689b170ee4079f9ed837cc20" ,
+"quantity": 2
+｝
+10
+11
+12
+]
+｝
+10
+11
+12
+13
+14
+15
+16
+17
+18
+201 Created
+• Preview
+← Visualize <
+"message":
+"Order Placed Successfully",
+"order":
+"orderStatus": "Pending",
+"shippingAddress": "123 Main Street, Mumbai",
+"billingAddress": "123 Main Street, Mumbai",
+"totalAmount": 998,
+"user": "64f0a12b9f3a2d2c8845a321" ,
+"orderItems": [
+"689b21c8ec795984fb01a7ef"
+"_id": "689b21c8ec795984fb01a7eb" ,
+"orderDate": "2025-08-12T11:13:12.848Z" ,
+"createdAt": "2025-08-12T11:13:12.851Z" ,
+"updatedAt": "2025-08-12T11:13:12.865Z" ,
+"__V": 1
+Send
+453 ms • 727 B • Cê | 000
+= Q 1
+}
+}
+Function: getAllOrders (req, res)
+• Retrieves all order records from the database using find (1}).
+• Populates associated user details: username, email, mobileNumber
+• Book details inside orderltems: title, category, coverlmage, price
+• Returns a JSON response with the list of all orders and 200 OK status.
+• If an error occurs, responds with 500 Internal Server Error: { "message": error.message }
+GET https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/order/getAllOrders
+Params Auth Headers (7) Body Scripts Tests Settings
+Body < A
+Cookies
+raw v JSON
+Beautify
+{} JSON v
+• Preview
+© Visualize
+<
+200 OK
+Send
+• 609 ms • 1.05 KB • Cê | 00c
+
+Question No : 1/1
+Function: getAllOrders(req, res)
+• Retrieves all order records from the database using find ({}).
+• Populates associated user details: username, email, mobileNumber
+• Book details inside orderltems: title, category, coverlmage, price
+• Returns a JSON response with the list of all orders and 200 OK status.
+• If an error occurs, responds with 500 Internal Server Error: { "message": error.message }
+GET https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/order/getAllOrders
+Params Auth Headers (7) Body Scripts Tests Settings
+Body ~ D
+Cookies
+raw v JSON V
+Beautify
+{} JSON v
+[
+1 Ctrl+Alt+P for Postbot
+2
+{
+Send v
+• Preview
+@ Visualize
+200 OK
+• 609 ms • 1.05 KB • Eề | 0.0
+引
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+231
+24
+"_id": "689b2260ec795984fb01a7f6" ,
+"orderStatus": "Pending",
+"shippingAddress": "123 Main Street, Mumbai",
+"billingAddress": "123 Main Street, Mumbai",
+"totalAmount": 998,
+"user" : {
+"_id": "68666bc1c91b66f8389c3d26",
+"username": "admin",
+"email": "admin@gmail.coom".
+"mobileNumber": "9876543322"
+｝，
+"orderItems": [
+"_id" : "689b2260ec795984fb01a7fa" ,
+"quantity": 2,
+"price": 499,
+"book" : {
+"_id": "689b170ee4079f9ed837cc20",
+"title": "The Great Gatsby",
+"price": 499,
+"category": "Fiction",
+"coverImage": "https://example.com/images/great-gatsby-
+jpg"
+TASK (Week 6)
+Day I:
+Controller: Order Controller (controllers/orderController.js)
+
+Question No: 1/1
+TASK (Week 6)
+Day I:
+Controller: Order Controller (controllers/orderController.js)
+Function: getOrderByld (req, res)
+• Retrieves a single order record based on the provided id using findByld (id).
+• Populates associated user details (username, email, mobileNumber)
+• Book details inside orderltems
+• If no order is found, responds with 404 Not Found: { "message": "Cannot find any order with ID {id}" }
+• If an error occurs, responds with 500 Internal Server Error: ( "message": error.message }
+GET https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/order/getOrderByld/689b2260ec795984fb01a7f6
+Params Auth Headers (7) Body Scripts Tests Settings
+raw < JSON v
+1 Ctrl+Alt+P for Postbot
+Cookies
+Beautify
+Body
+{} JSON ~
+2
+3
+200 OK
+Send<
+• 802 ms • 1.34 KB • ề | •.0
+51 = Q 1
+7
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+• Preview
+3 Visualize
+"_id": "689b2260ec795984fb01a7f6",
+"orderStatus": "Pending",
+"shippingAddress": "123 Main Street, Mumbai",
+"billingAddress": "123 Main Street, Mumbai",
+"totalAmount": 998,
+"user": {
+"_id": "68666bc1c91b66f8389c3d26",
+"username": "admin",
+"email": "admin@gmail.coom",
+"mobileNumber": "9876543322",
+"password": "Demo@123",
+"userRole": "Admin",
+__v": 0
+｝
+"orderItems": [
+"_id": "689b2260ec795984fb01a7fa",
+"quantity": 2,
+"price": 499,
+"book" : {
+"_id": "689b170ee4079f9ed837cc20",
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"description": "A classic novel set in the Jazz Age,
+exnloring themes of wealth. love. and the American
+
+Question No: 1/1
+Function: getOrdersByUserld (req, res)
+• Retrieves all orders belonging to a specific user using: find ({ user: userld })
+• Populates associated user details and book details inside orderltems.
+• Returns the orders with 200 OK status. If no orders are found, responds with 404 Not Found
+• If an error occurs, responds with 500 Internal Server Error: { "message": "Error fetching orders" }
+GET
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/order/getOrdersByUserld/68666bc1c91b66f8389c3d26
+Send<
+Params Auth Headers (7) Body Scripts Tests Settings
+raw v JSON v
+1 Ctrl+Alt+P for Postbot
+Cookies
+Beautify
+Body
+{} JSON v
+1
+2
+[
+• Preview
+｛2 Visualize <
+200 OK • 478 ms • 1.29 KB
+배Q
+1
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+"_id": "689b2260ec795984fb01a7f6",
+"orderStatus": "Pending",
+"shippingAddress": "123 Main Street, Mumbai",
+"billingAddress": "123 Main Street, Mumbai",
+"totalAmount" : 998,
+"user": {
+"_id": "68666bc1c91b66f8389c3d26",
+"username": "admin",
+"email": "admin@gmail.coom",
+"mobileNumber": "9876543322"
+了，
+"orderItems": [
+"_id": "689b2260ec795984fb01a7fa",
+"quantity": 2,
+"price": 499,
+"book": {
+"_id": "689b170ee4079f9ed837cc20",
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"description": "A classic novel set in the Jazz Age,
+exploring themes of wealth, love, and the American
+Dream."
+Function: updateOrder(req, res)
+• Updates an existing order using findByldAndUpdate(id, req.body, { new: true })
+• If no order with the given ID exists, responds with 404 Not Found: { "message": "Cannot find any order with ID {id}" }
+
+Question No: 1/1
+Function: updateOrder(req, res)
+• Updates an existing order using findByldAndUpdate(id, req.body, ( new: true s)
+• If no order with the given ID exists, responds with 404 Not Found: { "message": "Cannot find any order with ID {id}" }
+• On success, responds with 200 OK: { "message": "Order Updated Successfully", "order": updatedOrder }
+• If an error occurs, responds with 500 Internal Server Error: { "message": error.message }
+PUT
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/order/updateOrder/689b2260ec795984fb01a7f6
+Params Auth Headers (9) Body • Scripts Tests Settings
+raw < JSON v
+Cookies
+Beautify
+Body • D
+｛｝ JSONY
+• Preview
+Y Visualize
+<
+2
+200 OK
+3
+5子
+6
+"orderStatus": "Shipped",
+"shippingAddress": "456 New Road, Pune",
+"billingAddress": "456 New Road, Pune"
+10
+11
+12
+13
+14
+15
+16
+17
+18
+"message": "Order Updated Successfully",
+"order":
+"_id": "689b2260ec795984£b01a7f6",
+"orderStatus": "Shipped",
+"shippingAddress": "456 New Road, Pune",
+"billingAddress": "456 New Road, Pune",
+"totalAmount": 998,
+"user": "68666bc1c91b66f8389c3d26" ,
+"orderItems": [
+"689b2260ec795984fb01a7fa"
+],
+"orderDate": "2025-08-12T11:15:44.419Z" ,
+"createdAt": "2025-08-12T11:15:44.420Z" ,
+"updatedAt": "2025-08-12T11:23:26.122Z",
+"__V": 1
+｝
+Function: deleteOrder(req, res)
+• Deletes an order based on the provided id using findByldAndDelete(id).
+• If no order with the given ID exists, responds with 404 Not Found: { "message": "Cannot find any order with ID {id}" }
+• On success, responds with 200 OK: { "message": "Order Deleted Successfully" }
+• If an error occurs, responds with 500 Internal Server Error: { "message": error.message }
+Send v
+• 581 ms • 713B • E8 | 000
+내 Q
+
+Question No : 1 / 1
+Function: deleteOrder (req, res)
+• Deletes an order based on the provided id using findByldAndDelete(id).
+• If no order with the given ID exists, responds with 404 Not Found: {"message": "Cannot find any order with ID {id}" }
+• On success, responds with 200 OK: { "message": "Order Deleted Successfully" }
+• If an error occurs, responds with 500 Internal Server Error: { "message": error.message}
+DELETE https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/order/deleteOrder/689b2260ec795984fb01a7f6
+Params Auth Headers (7) Body Scripts Tests Settings
+raw< JSON <
+1 Ctrl+Alt+P for Postbot
+Cookies
+Beautify
+Body v D
+{} JSON v
+> Preview
+Y Visualize v
+200 OK
+Send
+• 456 ms • 348 B • Eề | •00
+2
+"message": "Order Deleted Successfully"
+｝
+Day 2:
+Model: Review (models/review.js)
+Fields and Validations:
+• reviewText
+• Type: String
+• Required: Yes
+• Validation: Trimmed to remove unnecessary spaces.
+• rating
+• Type: Number
+• Required: Yes
+• Validation: Minimum value should be 1, Maximum value should be 5.
+
+Question No: 1/1
+Day 2:
+Model: Review (models/review.js)
+Fields and Validations:
+• reviewText
+• Type: String
+• Required: Yes
+• Validation: Trimmed to remove unnecessary spaces.
+• rating
+• Type: Number
+• Required: Yes
+• Validation: Minimum value should be 1, Maximum value should be 5.
+• date
+• Type: Date
+• Default: Current date and time (Date.now).
+• user
+• Type: Objectld (Reference to the User model).
+• Required: Yes
+• book
+• Type: Objectld (Reference to the Book model).
+• Required: Yes
+Controller: Review Controller (controllers/reviewController.js)
+Function: getAllReviews (req, res)
+• Retrieves all review records from the database using find (f}).
+• Populates associated user details (username, email, mobileNumber) and book details (title, price).
+• Returns a JSON response with the list of all reviews.
+• If an error occurs, responds with a 500 Internal Server Error in the format: { message: error.message }.
+GET https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/review/getAllReviews
+Params Auth Headers (7) Body Scripts Tests Settings
+Body <
+Cookies
+raw<
+JSON<
+Beautify
+｛｝ JSONY
+1 Ctrl+Alt+P for Postbot
+• Preview & Visualize
+Send
+200 OK
+• 406 ms • 764 B • Gô | 006
+引
+배QIGa
+"_id": "689b5d5a366755fddaaaee7d",
+"reviewText": "An excellent book with deep insights into the
+subject. Highly recommended!",
+"rating": 5,
+"user": {
+" id": "68666h1291h66f838923026"
+
+Question No: 1/1
+• Keturns a soun response wit tie nist on an reviews.
+• If an error occurs, responds with a 500 Internal Server Error in the format: { message: error.message }.
+GET
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/review/getAllReviews
+Params Auth Headers (7) Body Scripts Tests Settings
+raw <
+JSON <
+1 Ctrl+Alt+P for Postbot
+Cookies
+Beautify
+Body v
+｛｝ JSON <
+1
+2
+[
+200 OK
+• Preview
+¿ Visualize
+Send
+• 406 ms • 764 B • €è |
+ood
+배Q
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+"_id": "689b5d5a366755fddaaaee7d",
+"reviewText": "An excellent book with deep insights into the
+subject. Highly recommended!",
+"rating": 5,
+"user": {
+"_id": "68666bc1c91b66f8389c3d26",
+"username": "admin",
+"email": "admin@gmail.coom",
+"mobileNumber": "9876543322"
+子，
+"book": {
+"_id": "689b170ee4079f9ed837cc20",
+"title": "The Great Gatsby",
+"price": 499
+｝，
+"date": "2025-08-12T15:27:22.945Z",
+"createdAt": "2025-08-12T15:27:22.948Z" ,
+"updatedAt" : "2025-08-12T15:27:22.948Z" ,
+"__V": 0
+Function: getReviewByld (req, res)
+• Retrieves a single review record based on the provided ID using findByld (id).
+• Populates associated user details and book details.
+• If no review is found, returns a 404 Not Found response.
+• If an error occurs, responds with a 500 Internal Server Error in the format: { message: error.message }.
+GET
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/review/getReviewByld/689b5d5a366755fddaaaee7d
+Send
+
+Question No: 1/1
+runction: getreviewbyla(req, res)
+• Retrieves a single review record based on the provided ID using findByld (id).
+• Populates associated user details and book details.
+• If no review is found, returns a 404 Not Found response.
+• If an error occurs, responds with a 500 Internal Server Error in the format: { message: error.message }.
+GET
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/review/getReviewByld/689b5d5a366755fddaaaee7d
+Params Auth Headers (7) Body Scripts Tests Settings
+raw v JSON
+1 Ctrl+Alt+P for Postbot
+Cookies
+Beautify
+Body v
+{ } JSON v
+1
+2
+3
+200 OK
+Send
+• 411 ms • 762B • C8 | 0•0.
+• Preview
+¿ Visualize
+く
+6
+7
+8
+10
+11
+14
+15
+16
+17
+18
+19
+20
+"_id": "689b5d5a366755fddaaaee7d",
+"reviewText": "An excellent book with deep insights into the subject.
+Highly recommended!",
+"rating": 5,
+"user" : {
+"_id": "68666bc1c91b66f8389c3d26",
+"username": "admin",
+"email": "admin@gmail.coom",
+"mobileNumber": "9876543322"
+3,
+"book" : [
+"_id": "689b170ee4079f9ed837cc20" ,
+"title": "The Great Gatsby",
+"price": 499
+子，
+"date": "2025-08-12T15:27:22.945Z",
+"createdAt": "2025-08-12T15:27:22.948Z" ,
+"updatedAt" : "2025-08-12T15:27:22.948Z" ,
+"__v"：◎
+Function: getReviewsByUserld (req, res)
+• Retrieves all reviews submitted by a specific user using find ({ user: userld }).
+• Populates associated user and book details.
+• If no reviews are found for the given user, returns a 404 Not Found response.
+• If an arrar nanure rachande with a 50n Internal Carver Errar in the format l maceana arror maccano!
+
+Question No: 1/1
+Function: getReviewsByUserld (req, res)
+• Retrieves all reviews submitted by a specific user using find ({ user: userld }).
+• Populates associated user and book details.
+• If no reviews are found for the given user, returns a 404 Not Found response.
+• If an error occurs, responds with a 500 Internal Server Error in the format: { message: error.message }.
+GET
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/review/getReviewsByUserld/68666bc1c91b66f8389c3d26
+Params Auth Headers (7) Body Scripts Tests Settings
+Body • D
+Cookies
+raw v JSON v
+Beautify
+｛｝ JSON<
+• Preview
+& Visualize
+1 Ctrl+Alt+P for Postbot
+200 OK
+Send
+• 400 ms • 736 B • Ge | 000
+4
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+"_id": "689b5d5a366755fddaaaee7d",
+"reviewText": "An excellent book with deep insights into the
+subject. Highly recommended!",
+"rating": 5,
+"user": {
+"_id": "68666bc1c91b66f8389c3d26",
+"username": "admin",
+"email": "admin@gmail.coom"
+｝
+"book": {
+"_id": "689b170ee4079f9ed837cc20",
+"title": "The Great Gatsby",
+"price": 499
+｝
+"date": "2025-08-12T15:27:22.945Z" ,
+"createdAt": "2025-08-12T15:27:22.948Z" ,
+"updatedAt": "2025-08-12T15:27:22.948Z" ,
+"_'V"：◎
+]
+Function: getReviewsByBookld(req, res)
+• Retrieves all reviews associated with a specific book using find { book: bookld }).
+• Populates associated user and book details.
+
+Question No: 1/1
+Function: getReviewsByBookld(req, res)
+• Retrieves all reviews associated with a specific book using find { book: bookld }).
+• Populates associated user and book details.
+• If no reviews are found for the given book, returns a 404 Not Found response.
+• If an error occurs, responds with a 500 Internal Server Error in the format: { message: error.message }.
+GET
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/review/getReviewsByBookld/689b170ee4079f9ed837cc20
+Params Auth Headers (7) Body Scripts Tests Settings
+Body v
+Cookies
+raw vJSON v
+Beautify
+{} JSON ~
+[
+• Preview
+¿ Visualize
+1 Ctrl+Alt+P for Postbot
+Send
+200 OK
+• 409 ms • 736 B • Eê | 000.
+引
+= Q一 2
+5
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+"_id": "689b5d5a366755fddaaaee7d",
+"reviewText": "An excellent book with deep insights into the
+subject. Highly recommended!",
+"rating": 5,
+"user": {
+"_id": "68666bc1c91b66f8389c3d26",
+"username": "admin",
+"email": "admin@gmail.coom"
+｝
+"book": {
+"_id": "689b170ee4079f9ed837cc20" ,
+"title": "The Great Gatsby",
+"price": 499
+子，
+"date": "2025-08-12T15:27:22.945Z",
+"createdAt": "2025-08-12T15:27:22.948Z" ,
+"updatedAt" : "2025-08-12T15:27:22.948Z",
+"__V": 0
+Function: addReview(req, res)
+• Creates a new review entry in the database using create(req.body).
+• On success, responds with a 201 Created status and a success message along with the newly created review
+• If an error occurs, responds with a 500 Internal Server Error in the format: { message: error.message }.
+POST
+httos://8080-abfdabeabcbaed309547087bfadcfdbaceceone.oremiumoroiect.examlv.io/review/addReview
+Send e
+
+Question No: 1/1
+Function: addReview(req, res)
+• Creates a new review entry in the database using create(req.body).
+• On success, responds with a 201 Created status and a success message along with the newly created review
+• If an error occurs, responds with a 500 Internal Server Error in the format: { message: error.message }.
+POST
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/review/addReview
+Params Auth Headers (9) Body • Scripts Tests Settings
+Cookies
+raw <
+JSON <
+Beautify
+1 €
+"reviewText": "An excellent book with deep insights into the subject.
+Highly recommended!",
+"rating": 5,
+"user": "68666bc1c91b66f8389c3d26",
+"book" : "689b170ee4079f9ed837cc20"
+6
+7
+Body v
+{} JSON v
+4
+7
+10
+11
+12
+13
+141
+子
+Send
+201 Created
+• 1.64 s • 687 B • Eà | 000.
+引
+• Preview
+” Visualize
+<
+"message": "Review Added Successfully",
+"review" : {
+"reviewText": "An excellent book with deep insights into the
+subject. Highly recommended!",
+"rating": 5,
+"user": "68666bc1c91b66f8389c3d26",
+"book": "689b170ee4079f9ed837cc20",
+"_id": "689b5d5a366755fddaaaee7d" ,
+"date": "2025-08-12T15:27:22.9452",
+"createdAt": "2025-08-12T15:27:22.948Z" ,
+"updatedAt": "2025-08-12T15:27:22.948Z" ,
+__V": 0
+Day 3:
+Function: updateReview (req, res)
+• Updates an existing review based on the provided ID using findByldAndUpdate(id, req.body, { new: true }).
+• If no review with the given ID exists, returns a 404 Not Found response.
+• On success, returns a 200 OK response with a success message and the updated review.
+• If an error occurs, responds with a 500 Internal Server Error in the format: { message: error.message }.
+PUT
+く
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/review/updateReview/689b5d5a366755fddaaaee7d
+Params Auth Headers (9) Body • Scripts Tests Settings
+Body v 9
+Cookies
+raw <
+JSON <
+Beautify
+{} JSON v
+> Preview
+Ya Visualize
+Send v
+200 OK
+• 395 ms • 684 B • €à ||
+000
+
+Question No: 1/1
+Day 3:
+Function: updateReview(req, res)
+• Updates an existing review based on the provided ID using findByldAndUpdate(id, req.body, { new: true }).
+• If no review with the given ID exists, returns a 404 Not Found response.
+• On success, returns a 200 OK response with a success message and the updated review.
+• If an error occurs, responds with a 500 Internal Server Error in the format: { message: error.message }.
+PUT
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/review/updateReview/689b5d5a366755fddaaaee7d
+Params Auth Headers (9) Body • Scripts Tests Settings
+Body ~ D
+Cookies
+raw< JSON v
+Beautify
+｛｝ JSONY
+• Preview
+° Visualize
+1
+{
+1 €
+2
+Sendl<
+200 OK
+• 395 ms • 684 B • Eã | •oo
+Ql
+"reviewText": "Updated review: Still a fantastic read, but I found
+some parts a bit slow.",
+"rating": 4
+5
+10
+11
+12
+13
+14
+"message":
+"Review Updated Successfully",
+"review" : {
+"_id": "689b5d5a366755fddaaaee7d",
+"reviewText": "Updated review: Still a fantastic read, but I found
+some parts a bit slow.",
+"rating": 4,
+"user": "68666bc1c91b66f8389c3d26" ,
+"book": "689b170ee4079f9ed837cc20",
+"date": "2025-08-12T15:27:22.945Z",
+"createdAt": "2025-08-12T15:27:22.948Z" ,
+"updatedAt": "2025-08-12T15:30:26.799Z",
+"IIV"：O
+Function: deleteReview(req, res)
+• Deletes a review record based on the provided ID using findByldAndDelete(id).
+• If no review with the given ID exists, returns a 404 Not Found response.
+• On success, returns a 200 OK response with a success message.
+• If an error occurs, responds with a 500 Internal Server Error in the format: { message: error.message }.
+
+Question No: 1 / 1
+Function: deleteReview(req, res)
+• Deletes a review record based on the provided ID using findByldAndDelete id).
+• If no review with the given ID exists, returns a 404 Not Found response.
+• On success, returns a 200 OK response with a success message.
+• If an error occurs, responds with a 500 Internal Server Error in the format: { message: error.message }.
+DELETE<
+https://8080-abfdabeabcbaed309547087bfadcfdbaceceone.premiumproject.examly.io/review/deleteReview/689b5d5a366755fddaaaee7d
+Params Auth Headers (7) Body Scripts Tests Settings
+Body • D
+Cookies
+raw v JSON v
+Beautify
+{} JSON v > Preview
+* Visualize
+1 Ctrl+Alt+P for Postbot
+1 2
+"message": "Review Deleted Successfully"
+200 OK
+Send<
+• 451 ms • 349 B • Eô | 000.
+｝
+Platform Instructions:
+Step 1:
+Open the terminal and enter the below command
+nvm use 14
+Step 2:
+Navigate to the project directory using:
+cd nodeabo
+
+Question No: 1/1
+Platform Instructions:
+Step 1:
+Open the terminal and enter the below command
+nvm use 14
+Step 2:
+Navigate to the project directory using:
+cd nodeapp
+Install the required node modules:
+npm install
+Step 3:
+Start the server using the command:
+npm start
+Step 4:
+To run the test cases, click the Run Test Case button.
+Note:
+• If any error occurs while running the app, delete the node_modules folder and run npm install again
+Note :
+The project will not be submitted if "Submit Project" is not done atleast once
